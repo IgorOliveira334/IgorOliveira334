@@ -28,40 +28,92 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 
 ### Languages
 
-<div align="left">
-  <a href="https://skillicons.dev/icons?i=css&theme=dark" target="_blank"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="80" alt="CSS"/><br/><sub>CSS</sub></a>
-  &nbsp;&nbsp;
-  <a href="https://skillicons.dev/icons?i=html&theme=dark" target="_blank"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="80" alt="HTML"/><br/><sub>HTML</sub></a>
-  &nbsp;&nbsp;
-  <a href="https://skillicons.dev/icons?i=js&theme=dark" target="_blank"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="80" alt="JavaScript"/><br/><sub>JavaScript</sub></a>
-  &nbsp;&nbsp;
-  <a href="https://skillicons.dev/icons?i=php&theme=dark" target="_blank"><img src="https://skillicons.dev/icons?i=php&theme=dark" width="80" alt="PHP"/><br/><sub>PHP</sub></a>
-  &nbsp;&nbsp;
-  <a href="https://skillicons.dev/icons?i=python&theme=dark" target="_blank"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="80" alt="Python"/><br/><sub>Python</sub></a>
-</div>
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://skillicons.dev/icons?i=css&theme=dark">
+        <img src="https://skillicons.dev/icons?i=css&theme=dark" width="80" alt="CSS"/>
+      </a>
+      <br/>CSS
+    </td>
+    <td align="center">
+      <a href="https://skillicons.dev/icons?i=html&theme=dark">
+        <img src="https://skillicons.dev/icons?i=html&theme=dark" width="80" alt="HTML"/>
+      </a>
+      <br/>HTML
+    </td>
+    <td align="center">
+      <a href="https://skillicons.dev/icons?i=js&theme=dark">
+        <img src="https://skillicons.dev/icons?i=js&theme=dark" width="80" alt="JavaScript"/>
+      </a>
+      <br/>JavaScript
+    </td>
+    <td align="center">
+      <a href="https://skillicons.dev/icons?i=php&theme=dark">
+        <img src="https://skillicons.dev/icons?i=php&theme=dark" width="80" alt="PHP"/>
+      </a>
+      <br/>PHP
+    </td>
+    <td align="center">
+      <a href="https://skillicons.dev/icons?i=python&theme=dark">
+        <img src="https://skillicons.dev/icons?i=python&theme=dark" width="80" alt="Python"/>
+      </a>
+      <br/>Python
+    </td>
+  </tr>
+</table>
 
 ### Frontend
 
-<div align="left">
-  <a href="https://skillicons.dev/icons?i=bootstrap&theme=dark" target="_blank"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="80" alt="Bootstrap"/><br/><sub>Bootstrap</sub></a>
-</div>
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://skillicons.dev/icons?i=bootstrap&theme=dark">
+        <img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="80" alt="Bootstrap"/>
+      </a>
+      <br/>Bootstrap
+    </td>
+  </tr>
+</table>
 
 ### Backend & Databases
 
-<div align="left">
-  <a href="https://skillicons.dev/icons?i=mysql&theme=dark" target="_blank"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="80" alt="MySQL"/><br/><sub>MySQL</sub></a>
-  &nbsp;&nbsp;
-  <a href="https://skillicons.dev/icons?i=firebase&theme=dark" target="_blank"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="80" alt="Firebase"/><br/><sub>Firebase</sub></a>
-</div>
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://skillicons.dev/icons?i=mysql&theme=dark">
+        <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="80" alt="MySQL"/>
+      </a>
+      <br/>MySQL
+    </td>
+    <td align="center">
+      <a href="https://skillicons.dev/icons?i=firebase&theme=dark">
+        <img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="80" alt="Firebase"/>
+      </a>
+      <br/>Firebase
+    </td>
+  </tr>
+</table>
 
 ### DevOps & Cloud
 
-<div align="left">
-  <a href="https://skillicons.dev/icons?i=aws&theme=dark" target="_blank"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="80" alt="AWS"/><br/><sub>AWS</sub></a>
-  &nbsp;&nbsp;
-  <a href="https://skillicons.dev/icons?i=vscode&theme=dark" target="_blank"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="80" alt="Visual Studio Code"/><br/><sub>Visual Studio Code</sub></a>
-</div>
-
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://skillicons.dev/icons?i=aws&theme=dark">
+        <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="80" alt="AWS"/>
+      </a>
+      <br/>AWS
+    </td>
+    <td align="center">
+      <a href="https://skillicons.dev/icons?i=vscode&theme=dark">
+        <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="80" alt="Visual Studio Code"/>
+      </a>
+      <br/>Visual Studio Code
+    </td>
+  </tr>
+</table>
+```
 ## Languages
 
 - 🌐 **Inglês** · ![Basic](https://img.shields.io/badge/-Basic-ff4444?style=flat-square)
