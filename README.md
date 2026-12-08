@@ -24,9 +24,7 @@ HTML5 • CSS3 • JavaScript
 
 ## 📱 Mobile Development
 
-\<p align="left">
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg)" width="55" />
-\</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg)" width="55" /> \</p>
 
 Ionic Framework
 
@@ -55,7 +53,7 @@ MySQL
 
 ## ☁️ Cloud
 
-\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg)" width="55" /> \</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg)" width="55" alt="AWS" /> \</p>
 
 AWS
 
