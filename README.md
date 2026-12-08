@@ -1,104 +1,26 @@
-# 👋 Olá, eu sou Igor Oliveira
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e87a,100:007a3d&height=240§ion=header&text=GitHub%20Profile&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Developer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Banner do perfil do GitHub"/>
+</div>
 
-## 🎨 Front-End Developer | 📱 Mobile Developer
+<div align="center">
 
-Desenvolvedor apaixonado por tecnologia, criação de interfaces modernas e desenvolvimento de aplicações Web e Mobile responsivas.
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://igor.oliveira.7780@gmail.com) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:igor.oliveira.7780@gmail.com)
 
-Formado em **Análise e Desenvolvimento de Sistemas**, busco evolução constante através de projetos práticos, novas tecnologias e desafios reais.
+![Open to work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20work-00e87a?style=flat-square) [![Building -> Igor Oliveira](https://img.shields.io/badge/Building%20-%3E%20Igor%20Oliveira-6366f1?style=flat-square&logo=github&logoColor=white)](https://github.com/IgorOliveira334) ![Rio de Janeiro](https://img.shields.io/badge/Rio%20de%20Janeiro-333?style=flat-square)
 
----
+</div>
 
-# 🚀 Tecnologias & Ferramentas
+### Idiomas
+- 🇬🇧 **Inglês** · ![Nativo](https://img.shields.io/badge/-Native-00e87a?style=flat-square)
 
-## 🎨 Front-End
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="55" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="55" alt="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="55" alt="JavaScript" />
-</p>
-
-HTML5 • CSS3 • JavaScript
+![Citação](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 ---
 
-## 📱 Mobile Development
+<div align="center">
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" width="55" alt="Ionic" />
-</p>
+<sub>Feito com <a href="https://lebedevnet.github.io/ReadmeForge/">ReadmeForge</a></sub>
 
-Ionic Framework
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e87a,100:007a3d&height=120§ion=footer" width="100%" alt="Rodapé com efeito de onda"/>
 
----
-
-## ⚙️ Back-End & Services
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="55" alt="PHP" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="55" alt="Firebase" />
-</p>
-
-PHP • Firebase
-
----
-
-## 🗄️ Banco de Dados
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="55" alt="MySQL" />
-</p>
-
-MySQL
-
----
-
-## ☁️ Cloud
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="55" height="55" alt="AWS" />
-</p>
-
-AWS
-
----
-
-# 💡 Sobre Mim
-
-💻 Focado no desenvolvimento Front-End moderno e na criação de interfaces responsivas e funcionais.
-
-📱 Interesse em desenvolvimento de aplicações Mobile utilizando Ionic.
-
-⚡ Buscando aprimorar conhecimentos em:
-
-- Interfaces Responsivas
-- UI/UX
-- Performance Web
-- Arquitetura Front-End
-- Cloud Computing
-
-📚 Sempre estudando novas tecnologias e desenvolvendo projetos para evolução contínua.
-
----
-
-# 🎯 Objetivos
-
-✔️ Evoluir como Desenvolvedor Front-End
-
-✔️ Criar aplicações modernas e responsivas
-
-✔️ Aprimorar conhecimentos em Mobile Development
-
-✔️ Desenvolver projetos práticos e relevantes
-
-✔️ Trabalhar com tecnologias inovadoras
-
----
-
-# 📫 Contato
-
-📧 **Email:** [igor.oliveira.7780@gmail.com](mailto:igor.oliveira.7780@gmail.com)
-
-💼 **LinkedIn:** [www.linkedin.com/in/igor-oliveira-15b949320](https://www.linkedin.com/in/igor-oliveira-15b949320)
-
-💻 **GitHub:** [github.com/IgorOliveira334](https://github.com/IgorOliveira334)
+</div>
