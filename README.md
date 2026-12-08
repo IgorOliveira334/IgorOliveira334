@@ -12,11 +12,7 @@ Formado em **Análise e Desenvolvimento de Sistemas**, busco evolução constant
 
 ## 🎨 Front-End
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="55" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="55" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="55" />
-</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" width="55" alt="HTML5" />   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" width="55" alt="CSS3" />   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" width="55" alt="JavaScript" /> \</p>
 
 HTML5 • CSS3 • JavaScript
 
@@ -24,9 +20,7 @@ HTML5 • CSS3 • JavaScript
 
 ## 📱 Mobile Development
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" width="55" />
-</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg)" width="55" alt="Ionic Framework" /> \</p>
 
 Ionic Framework
 
@@ -34,10 +28,7 @@ Ionic Framework
 
 ## ⚙️ Back-End & Services
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="55" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="55" />
-</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg)" width="55" alt="PHP" />   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg)" width="55" alt="Firebase" /> \</p>
 
 PHP • Firebase
 
@@ -45,9 +36,7 @@ PHP • Firebase
 
 ## 🗄️ Banco de Dados
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="55" />
-</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)" width="55" alt="MySQL" /> \</p>
 
 MySQL
 
@@ -55,15 +44,11 @@ MySQL
 
 ## ☁️ Cloud
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="55" />
-</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg)" width="55" alt="AWS" /> \</p>
 
-## AWS
+AWS
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="55" alt="AWS" />
-</p>
+---
 
 # 💡 Sobre Mim
 
@@ -73,11 +58,11 @@ MySQL
 
 ⚡ Buscando aprimorar conhecimentos em:
 
-* Interfaces Responsivas
-* UI/UX
-* Performance Web
-* Arquitetura Front-End
-* Cloud Computing
+- Interfaces Responsivas
+- UI/UX
+- Performance Web
+- Arquitetura Front-End
+- Cloud Computing
 
 📚 Sempre estudando novas tecnologias e desenvolvendo projetos para evolução contínua.
 
@@ -86,19 +71,25 @@ MySQL
 # 🎯 Objetivos
 
 ✔️ Evoluir como Desenvolvedor Front-End
+
 ✔️ Criar aplicações modernas e responsivas
+
 ✔️ Aprimorar conhecimentos em Mobile Development
+
 ✔️ Desenvolver projetos práticos e relevantes
+
 ✔️ Trabalhar com tecnologias inovadoras
 
 ---
 
 # 📫 Contato
 
-📧 **Email:** [igor.oliveira.7780@gmail.com](mailto:igor.oliveira.7780@gmail.com)
+📧 **Email:** [igor.oliveira.7780@gmail.com](mailto\:igor.oliveira.7780@gmail.com)
 
 💼 **LinkedIn:**
+
 [www.linkedin.com/in/igor-oliveira-15b949320](https://www.linkedin.com/in/igor-oliveira-15b949320)
 
 💻 **GitHub:**
+
 [github.com/IgorOliveira334](https://github.com/IgorOliveira334)
