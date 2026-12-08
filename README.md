@@ -56,7 +56,7 @@ MySQL
 ## ☁️ Cloud
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="55" height="55" alt="AWS" style="background-color: white; padding: 5px; border-radius: 6px;" />
+  <img src="https://cdn.simpleicons.org/amazonaws/232F3E" width="55" height="55" alt="AWS" style="background: #FFFFFF;" />
 </p>
 
 AWS
