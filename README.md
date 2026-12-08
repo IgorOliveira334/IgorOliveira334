@@ -12,11 +12,11 @@ Formado em **Análise e Desenvolvimento de Sistemas**, busco evolução constant
 
 ## 🎨 Front-End
 
-\<p align="left">
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" width="55" />
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" width="55" />
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" width="55" />
-\</p>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="55" alt="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="55" alt="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="55" alt="JavaScript" />
+</p>
 
 HTML5 • CSS3 • JavaScript
 
@@ -24,7 +24,9 @@ HTML5 • CSS3 • JavaScript
 
 ## 📱 Mobile Development
 
-\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg)" width="55" /> \</p>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" width="55" alt="Ionic" />
+</p>
 
 Ionic Framework
 
@@ -32,10 +34,10 @@ Ionic Framework
 
 ## ⚙️ Back-End & Services
 
-\<p align="left">
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg)" width="55" />
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg)" width="55" />
-\</p>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="55" alt="PHP" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="55" alt="Firebase" />
+</p>
 
 PHP • Firebase
 
@@ -43,9 +45,9 @@ PHP • Firebase
 
 ## 🗄️ Banco de Dados
 
-\<p align="left">
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)" width="55" />
-\</p>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="55" alt="MySQL" />
+</p>
 
 MySQL
 
@@ -53,7 +55,9 @@ MySQL
 
 ## ☁️ Cloud
 
-\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg)" width="55" alt="AWS" /> \</p>
+<p align="left">
+  <img src="https://cdn.simpleicons.org/amazonaws/FF9900" width="55" height="55" alt="Amazon Web Services (AWS)" />
+</p>
 
 AWS
 
@@ -93,12 +97,8 @@ AWS
 
 # 📫 Contato
 
-📧 **Email:** [igor.oliveira.7780@gmail.com](mailto\:igor.oliveira.7780@gmail.com)
+📧 **Email:** [igor.oliveira.7780@gmail.com](mailto:igor.oliveira.7780@gmail.com)
 
-💼 **LinkedIn:**
+💼 **LinkedIn:** [www.linkedin.com/in/igor-oliveira-15b949320](https://www.linkedin.com/in/igor-oliveira-15b949320)
 
-[www.linkedin.com/in/igor-oliveira-15b949320](https://www.linkedin.com/in/igor-oliveira-15b949320)
-
-💻 **GitHub:**
-
-[github.com/IgorOliveira334](https://github.com/IgorOliveira334)
+💻 **GitHub:** [github.com/IgorOliveira334](https://github.com/IgorOliveira334)
