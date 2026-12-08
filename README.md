@@ -56,7 +56,7 @@ MySQL
 ## ☁️ Cloud
 
 <p align="left">
-  <img src="https://cdn.simpleicons.org/amazonaws/FF9900" width="55" height="55" alt="Amazon Web Services (AWS)" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="55" alt="AWS" />
 </p>
 
 AWS
