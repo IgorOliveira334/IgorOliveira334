@@ -56,9 +56,7 @@ MySQL
 ## ☁️ Cloud
 
 <p align="left">
-  <span style="display: inline-block; background-color: #FFFFFF; padding: 8px; border-radius: 6px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="55" height="55" alt="AWS" />
-  </span>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" width="90" alt="AWS" />
 </p>
 
 AWS
