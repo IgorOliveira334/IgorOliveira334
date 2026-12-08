@@ -4,7 +4,7 @@
 
   <br/>
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-oliveira-dev01) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:igor.oliveira7780@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/IgorOliveira334/Portfolio)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-oliveira-dev01) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=igor.oliveira7780@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/IgorOliveira334/Portfolio)
 
   ![Open to work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20work-a855f7?style=flat-square) [![GitHub](https://img.shields.io/badge/GitHub-Igor%20Oliveira-6366f1?style=flat-square&logo=github&logoColor=white)](https://github.com/IgorOliveira334) ![Rio de Janeiro](https://img.shields.io/badge/Rio%20de%20Janeiro-333?style=flat-square)
 
