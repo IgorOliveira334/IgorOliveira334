@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:360033,100:0b8793&height=240&section=header&text=Igor%20Oliveira&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Frontend%20Developer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Igor Oliveira banner"/>
 
@@ -30,31 +30,31 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 <table>
   <tr>
     <td align="center">
-      <a href="https://skillicons.dev/icons?i=css&theme=dark">
+      <a href="https://skillicons.dev/icons?i=css&theme=dark" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=css&theme=dark" width="80" alt="CSS"/>
       </a>
       <br/>CSS
     </td>
     <td align="center">
-      <a href="https://skillicons.dev/icons?i=html&theme=dark">
+      <a href="https://skillicons.dev/icons?i=html&theme=dark" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=html&theme=dark" width="80" alt="HTML"/>
       </a>
       <br/>HTML
     </td>
     <td align="center">
-      <a href="https://skillicons.dev/icons?i=js&theme=dark">
+      <a href="https://skillicons.dev/icons?i=js&theme=dark" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=js&theme=dark" width="80" alt="JavaScript"/>
       </a>
       <br/>JavaScript
     </td>
     <td align="center">
-      <a href="https://skillicons.dev/icons?i=php&theme=dark">
+      <a href="https://skillicons.dev/icons?i=php&theme=dark" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=php&theme=dark" width="80" alt="PHP"/>
       </a>
       <br/>PHP
     </td>
     <td align="center">
-      <a href="https://skillicons.dev/icons?i=python&theme=dark">
+      <a href="https://skillicons.dev/icons?i=python&theme=dark" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=python&theme=dark" width="80" alt="Python"/>
       </a>
       <br/>Python
@@ -67,7 +67,7 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 <table>
   <tr>
     <td align="center">
-      <a href="https://skillicons.dev/icons?i=bootstrap&theme=dark">
+      <a href="https://skillicons.dev/icons?i=bootstrap&theme=dark" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="80" alt="Bootstrap"/>
       </a>
       <br/>Bootstrap
@@ -80,13 +80,13 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 <table>
   <tr>
     <td align="center">
-      <a href="https://skillicons.dev/icons?i=mysql&theme=dark">
+      <a href="https://skillicons.dev/icons?i=mysql&theme=dark" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="80" alt="MySQL"/>
       </a>
       <br/>MySQL
     </td>
     <td align="center">
-      <a href="https://skillicons.dev/icons?i=firebase&theme=dark">
+      <a href="https://skillicons.dev/icons?i=firebase&theme=dark" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="80" alt="Firebase"/>
       </a>
       <br/>Firebase
@@ -99,13 +99,13 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 <table>
   <tr>
     <td align="center">
-      <a href="https://skillicons.dev/icons?i=aws&theme=dark">
+      <a href="https://skillicons.dev/icons?i=aws&theme=dark" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="80" alt="AWS"/>
       </a>
       <br/>AWS
     </td>
     <td align="center">
-      <a href="https://skillicons.dev/icons?i=vscode&theme=dark">
+      <a href="https://skillicons.dev/icons?i=vscode&theme=dark" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="80" alt="Visual Studio Code"/>
       </a>
       <br/>Visual Studio Code
