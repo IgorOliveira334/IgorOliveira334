@@ -56,7 +56,7 @@ MySQL
 ## ☁️ Cloud
 
 <p align="left">
-  <img src="https://brandlogos.sgp1.digitaloceanspaces.com/svg/lobehub/aws-brand-color.svg" width="55" alt="AWS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="55" height="55" alt="AWS" />
 </p>
 
 AWS
