@@ -116,7 +116,7 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 
 ## Languages
 
-- 🌐 **Inglês** · ![Basic](https://img.shields.io/badge/-Basic-ff4444?style=flat-square)
+- 🌐 **Inglês**  ![Basic](https://img.shields.io/badge/-Basic-ff4444?style=flat-square)
 
 ---
 
