@@ -30,7 +30,7 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 <table>
   <tr>
     <td align="center">
-      <a href="https://skillicons.dev/icons?i=css&theme=darksize=256" target="_blank" rel="noopener noreferrer">
+      <a href="https://skillicons.dev/icons?i=css&theme=dark" target="_blank" rel="noopener noreferrer">
         <img src="https://skillicons.dev/icons?i=css&theme=dark" width="80" alt="CSS"/>
       </a>
       <br/>CSS
