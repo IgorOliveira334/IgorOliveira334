@@ -1,128 +1,68 @@
- <div align="center">
+<div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:360033,100:0b8793&height=240&section=header&text=Igor%20Oliveira&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Frontend%20Developer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Igor Oliveira banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:360033,100:0b8793&height=220&section=header&text=Igor%20Oliveira&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Front-End&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn" width="100%" alt="Banner com o nome Igor Oliveira e a identificação Desenvolvedor Front-End" />
 
-  <br/>
-
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-oliveira-dev01) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=igor.oliveira7780@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/IgorOliveira334/Portfolio)
-
-  ![Open to work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20work-a855f7?style=flat-square) [![GitHub](https://img.shields.io/badge/GitHub-Igor%20Oliveira-6366f1?style=flat-square&logo=github&logoColor=white)](https://github.com/IgorOliveira334) ![Rio de Janeiro](https://img.shields.io/badge/Rio%20de%20Janeiro-333?style=flat-square)
+  <p>
+    <a href="https://github.com/IgorOliveira334">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/igor-oliveira-15b949320/">LinkedIn</a> ·
+    <a href="mailto:igor.oliveira.7780@gmail.com">E-mail</a> ·
+    <a href="https://github.com/IgorOliveira334/Portfolio">Portfólio</a>
+  </p>
 
 </div>
 
-## About
+## Sobre mim
 
-Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos em HTML, CSS e JavaScript e busco aprimorar minhas habilidades por meio de projetos práticos, criando interfaces responsivas, acessíveis e funcionais.
+Sou formado em **Análise e Desenvolvimento de Sistemas** e tenho foco em **desenvolvimento Front-End**. Trabalho principalmente com HTML, CSS e JavaScript, criando interfaces web e desenvolvendo projetos para aprimorar minhas habilidades.
 
-- ⌖ **Location** · Rio de janeiro
-- ◎ **Education** · Ensino Supeior Completo
-- ⟳ **Learning** · JavaScript, Desenvolvimento Front-End, Design Responsivo, Acessibilidade Digital e Git/GitHub
-- ✦ **Fun fact** · Gosto de transformar ideias em projetos reais por meio da programação e estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades em desenvolvimento web.
+Tenho interesse em acessibilidade digital, responsividade, usabilidade e boas práticas de desenvolvimento.
 
-## Featured Projects
+## Tecnologias
 
-- [Dust in the Wind](https://github.com/IgorOliveira334/Dust-in-the-Wind) — Aplicação híbrida de futebol desenvolvida com Ionic, Angular e TypeScript. O projeto reúne notícias, consulta de placares, área de usuário e uma interface de chatbot voltada a assuntos relacionados ao futebol.
+### Principais
 
-## Stack
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
 
-### Languages
+### Outras tecnologias utilizadas em projetos
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://skillicons.dev/icons?i=css&theme=dark" target="_blank" rel="noopener noreferrer">
-        <img src="https://skillicons.dev/icons?i=css&theme=dark" width="80" alt="CSS"/>
-      </a>
-      <br/>CSS
-    </td>
-    <td align="center">
-      <a href="https://skillicons.dev/icons?i=html&theme=dark" target="_blank" rel="noopener noreferrer">
-        <img src="https://skillicons.dev/icons?i=html&theme=dark" width="80" alt="HTML"/>
-      </a>
-      <br/>HTML
-    </td>
-    <td align="center">
-      <a href="https://skillicons.dev/icons?i=js&theme=dark" target="_blank" rel="noopener noreferrer">
-        <img src="https://skillicons.dev/icons?i=js&theme=dark" width="80" alt="JavaScript"/>
-      </a>
-      <br/>JavaScript
-    </td>
-    <td align="center">
-      <a href="https://skillicons.dev/icons?i=php&theme=dark" target="_blank" rel="noopener noreferrer">
-        <img src="https://skillicons.dev/icons?i=php&theme=dark" width="80" alt="PHP"/>
-      </a>
-      <br/>PHP
-    </td>
-    <td align="center">
-      <a href="https://skillicons.dev/icons?i=python&theme=dark" target="_blank" rel="noopener noreferrer">
-        <img src="https://skillicons.dev/icons?i=python&theme=dark" width="80" alt="Python"/>
-      </a>
-      <br/>Python
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" alt="Ionic" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
-### Frontend
+## Projetos
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://skillicons.dev/icons?i=bootstrap&theme=dark" target="_blank" rel="noopener noreferrer">
-        <img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="80" alt="Bootstrap"/>
-      </a>
-      <br/>Bootstrap
-    </td>
-  </tr>
-</table>
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [Portfólio](https://github.com/IgorOliveira334/Portfolio) | Site pessoal para apresentar meu perfil e meus projetos. | HTML, CSS e JavaScript |
+| [Dust in the Wind](https://github.com/IgorOliveira334/Dust-in-the-Wind) | Aplicação híbrida relacionada a futebol, com notícias, placares e área de usuário. | Ionic, Angular e TypeScript |
+| [Livraria Universal](https://github.com/IgorOliveira334/Livraria-Universal) | Sistema web de livraria com catálogo e gerenciamento de dados. | PHP e MySQL |
+| [Portal de Vagas de Estágio](https://github.com/IgorOliveira334/site-estagio-LocalStorage) | Projeto web demonstrativo com formulários e armazenamento no navegador. | HTML, CSS e JavaScript |
+| [Smart Office](https://github.com/IgorOliveira334/smart-office) | Simulador de dados de sensores para um ambiente de escritório. | Python, Pandas e NumPy |
 
-### Backend & Databases
+## Formação e interesses
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://skillicons.dev/icons?i=mysql&theme=dark" target="_blank" rel="noopener noreferrer">
-        <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="80" alt="MySQL"/>
-      </a>
-      <br/>MySQL
-    </td>
-    <td align="center">
-      <a href="https://skillicons.dev/icons?i=firebase&theme=dark" target="_blank" rel="noopener noreferrer">
-        <img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="80" alt="Firebase"/>
-      </a>
-      <br/>Firebase
-    </td>
-  </tr>
-</table>
+- **Formação:** Análise e Desenvolvimento de Sistemas.
+- **Foco:** Desenvolvimento Front-End.
+- **Interesses:** acessibilidade digital, interfaces responsivas, experiência do usuário e desenvolvimento web.
 
-### DevOps & Cloud
+## Contato
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://skillicons.dev/icons?i=aws&theme=dark" target="_blank" rel="noopener noreferrer">
-        <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="80" alt="AWS"/>
-      </a>
-      <br/>AWS
-    </td>
-    <td align="center">
-      <a href="https://skillicons.dev/icons?i=vscode&theme=dark" target="_blank" rel="noopener noreferrer">
-        <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="80" alt="Visual Studio Code"/>
-      </a>
-      <br/>Visual Studio Code
-    </td>
-  </tr>
-</table>
-
-## Languages
-
-- 🌐 **Inglês** · ![Basic](https://img.shields.io/badge/-Basic-ff4444?style=flat-square)
-
----
+- **GitHub:** [IgorOliveira334](https://github.com/IgorOliveira334)
+- **LinkedIn:** [linkedin.com/in/igor-oliveira-15b949320](https://www.linkedin.com/in/igor-oliveira-15b949320/)
+- **E-mail:** [igor.oliveira.7780@gmail.com](mailto:igor.oliveira.7780@gmail.com)
 
 <div align="center">
-
-  <sub>Made with <a href="https://lebedevnet.github.io/ReadmeForge/">ReadmeForge</a> · <a href="https://github.com/IgorOliveira344">github.com/IgorOliveira344</a></sub>
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:360033,100:0b8793&height=120&section=footer" width="100%" alt="Footer wave"/>
-
+  <sub>Obrigado por visitar meu perfil!</sub>
 </div>
