@@ -1,4 +1,3 @@
-
 <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:360033,100:0b8793&height=240&section=header&text=Igor%20Oliveira&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Frontend%20Developer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Igor Oliveira banner"/>
@@ -113,7 +112,7 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
     </td>
   </tr>
 </table>
-```
+
 ## Languages
 
 - 🌐 **Inglês** · ![Basic](https://img.shields.io/badge/-Basic-ff4444?style=flat-square)
@@ -127,4 +126,3 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:360033,100:0b8793&height=120&section=footer" width="100%" alt="Footer wave"/>
 
 </div>
-```
