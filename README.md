@@ -10,15 +10,21 @@
    
   
 </div>
+
 About
+
 Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos em HTML, CSS e JavaScript e busco aprimorar minhas habilidades por meio de projetos práticos, criando interfaces responsivas, acessíveis e funcionais.
+
 - ⌖ Location · Rio de janeiro
 - ◎ Education · Ensino Supeior Completo
 - ⟳ Learning · JavaScript, Desenvolvimento Front-End, Design Responsivo, Acessibilidade Digital e Git/GitHub
 - ✦ Fun fact · Gosto de transformar ideias em projetos reais por meio da programação e estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades em desenvolvimento web.
+
 Featured Projects
+
 - Dust in the Wind — Aplicação híbrida de futebol desenvolvida com Ionic, Angular e TypeScript. O projeto reúne notícias, consulta de placares, área de usuário e uma interface de chatbot voltada a assuntos relacionados ao futebol.
 Stack
+
 Languages
 
 <a href="https://skillicons.dev/icons?i=css&theme=dark" target="_blank"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="80" alt="CSS"/></a>
