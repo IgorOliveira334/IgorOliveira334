@@ -104,14 +104,13 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 
 <table>
   <tr>
- <td align="center" width="100" bgcolor="#ffffff">
-  <a href="https://101icons.com/cdn/logos/aws.svg?color=%23252f3e" target="_blank" rel="noopener noreferrer">
+<td align="center" width="100">
+  <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" target="_blank" rel="noopener noreferrer">
     <img
-      src="https://101icons.com/cdn/logos/aws.svg?color=%23252f3e"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg"
       width="48"
       height="48"
       alt="AWS"
-      style="display:block; margin:auto;"
     />
   </a>
   <br/>AWS
