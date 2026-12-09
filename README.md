@@ -26,7 +26,7 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 
 ## Stack
 
-### Linguagens 
+### languages
 
 <table>
   <tr>
@@ -119,11 +119,5 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 - 🌐 **Inglês**  ![Basic](https://img.shields.io/badge/-Basic-ff4444?style=flat-square)
 
 ---
-
-<div align="center">
-
-  <sub>Made with <a href="https://lebedevnet.github.io/ReadmeForge/">ReadmeForge</a> · <a href="https://github.com/IgorOliveira344">github.com/IgorOliveira344</a></sub>
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:360033,100:0b8793&height=120&section=footer" width="100%" alt="Footer wave"/>
 
 </div>
