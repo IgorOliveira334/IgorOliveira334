@@ -26,7 +26,7 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 
 ## Stack
 
-### Languages
+### Linguagens 
 
 <table>
   <tr>
