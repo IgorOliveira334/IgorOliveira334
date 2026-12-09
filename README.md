@@ -105,11 +105,16 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 <table>
   <tr>
     <td align="center" width="100">
-      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" target="_blank">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="48" height="48" alt="AWS"/>
-      </a>
-      <br/>AWS
-    </td>
+  <a href="https://github.com/devicons/devicon/blob/v2.18.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" target="_blank">
+    <img
+      src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
+      width="48"
+      height="48"
+      alt="AWS"
+    />
+  </a>
+  <br/>AWS
+</td>
     <td align="center" width="100">
       <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" target="_blank">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="48" height="48" alt="Visual Studio Code"/>
