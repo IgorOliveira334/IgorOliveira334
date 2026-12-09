@@ -120,4 +120,6 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 
 ---
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=120&section=footer" width="100%" alt="Rodapé com efeito de onda roxa"/>
+
 </div>
