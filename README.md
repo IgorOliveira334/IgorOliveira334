@@ -28,39 +28,40 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 
 ### Languages
 
+
+## Stack
+
+### Languages
+
 <table>
   <tr>
-  <td align="center" width="100">
-  <img
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
-    width="48"
-    height="48"
-    alt="CSS"
-    style="display:block; margin:auto;"
-  />
-  <br/>CSS
-</td>
     <td align="center" width="100">
-      <a href="https://skillicons.dev/icons?i=html&theme=dark">
-        <img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML"/>
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="48" height="48" alt="CSS"/>
+      </a>
+      <br/>CSS
+    </td>
+    <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="48" height="48" alt="HTML"/>
       </a>
       <br/>HTML
     </td>
     <td align="center" width="100">
-      <a href="https://skillicons.dev/icons?i=js&theme=dark">
-        <img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript"/>
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript"/>
       </a>
       <br/>JavaScript
     </td>
     <td align="center" width="100">
-      <a href="https://skillicons.dev/icons?i=php&theme=dark">
-        <img src="https://skillicons.dev/icons?i=php&theme=dark" width="48" height="48" alt="PHP"/>
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="48" height="48" alt="PHP"/>
       </a>
       <br/>PHP
     </td>
     <td align="center" width="100">
-      <a href="https://skillicons.dev/icons?i=python&theme=dark">
-        <img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" height="48" alt="Python"/>
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python"/>
       </a>
       <br/>Python
     </td>
@@ -72,8 +73,8 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 <table>
   <tr>
     <td align="center" width="100">
-      <a href="https://skillicons.dev/icons?i=bootstrap&theme=dark">
-        <img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="48" height="48" alt="Bootstrap"/>
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="48" height="48" alt="Bootstrap"/>
       </a>
       <br/>Bootstrap
     </td>
@@ -85,14 +86,14 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 <table>
   <tr>
     <td align="center" width="100">
-      <a href="https://skillicons.dev/icons?i=mysql&theme=dark">
-        <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" height="48" alt="MySQL"/>
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL"/>
       </a>
       <br/>MySQL
     </td>
     <td align="center" width="100">
-      <a href="https://skillicons.dev/icons?i=firebase&theme=dark">
-        <img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="48" height="48" alt="Firebase"/>
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" width="48" height="48" alt="Firebase"/>
       </a>
       <br/>Firebase
     </td>
@@ -104,14 +105,14 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 <table>
   <tr>
     <td align="center" width="100">
-      <a href="https://skillicons.dev/icons?i=aws&theme=dark">
-        <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" height="48" alt="AWS"/>
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="48" height="48" alt="AWS"/>
       </a>
       <br/>AWS
     </td>
     <td align="center" width="100">
-      <a href="https://skillicons.dev/icons?i=vscode&theme=dark">
-        <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="Visual Studio Code"/>
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="48" height="48" alt="Visual Studio Code"/>
       </a>
       <br/>Visual Studio Code
     </td>
