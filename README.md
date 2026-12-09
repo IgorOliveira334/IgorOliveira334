@@ -63,7 +63,7 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
   </tr>
 </table>
 
-### Frontend
+### Framework
 
 <table>
   <tr>
