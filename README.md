@@ -31,11 +31,11 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 <table>
   <tr>
     <td align="center" width="100">
-      <a href="https://skillicons.dev/icons?i=css&theme=dark">
-        <img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS"/>
-      </a>
-      <br/>CSS
-    </td>
+  <a href="https://skillicons.dev/icons?i=css&theme=dark">
+    <img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS" style="display:block; object-fit:contain;"/>
+  </a>
+  <br/>CSS
+</td>
     <td align="center" width="100">
       <a href="https://skillicons.dev/icons?i=html&theme=dark">
         <img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML"/>
