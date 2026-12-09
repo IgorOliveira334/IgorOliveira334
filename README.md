@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:360033,100:0b8793&height=240&section=header&text=Igor%20Oliveira&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Frontend%20Developer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Igor Oliveira banner"/>
 
@@ -15,19 +14,14 @@
 
 Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos em HTML, CSS e JavaScript e busco aprimorar minhas habilidades por meio de projetos práticos, criando interfaces responsivas, acessíveis e funcionais.
 
-- ⌖ **Location** · Rio de janeiro
-- ◎ **Education** · Ensino Supeior Completo
+- ⌖ **Location** · Rio de Janeiro
+- ◎ **Education** · Ensino Superior Completo
 - ⟳ **Learning** · JavaScript, Desenvolvimento Front-End, Design Responsivo, Acessibilidade Digital e Git/GitHub
 - ✦ **Fun fact** · Gosto de transformar ideias em projetos reais por meio da programação e estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades em desenvolvimento web.
 
 ## Featured Projects
 
 - [Dust in the Wind](https://github.com/IgorOliveira334/Dust-in-the-Wind) — Aplicação híbrida de futebol desenvolvida com Ionic, Angular e TypeScript. O projeto reúne notícias, consulta de placares, área de usuário e uma interface de chatbot voltada a assuntos relacionados ao futebol.
-
-## Stack
-
-### Languages
-
 
 ## Stack
 
@@ -104,17 +98,12 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 
 <table>
   <tr>
-<td align="center" width="100">
-  <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" target="_blank" rel="noopener noreferrer">
-    <img
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg"
-      width="48"
-      height="48"
-      alt="AWS"
-    />
-  </a>
-  <br/>AWS
-</td>
+    <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" target="_blank" rel="noopener noreferrer">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="48" height="48" alt="AWS"/>
+      </a>
+      <br/>AWS
+    </td>
     <td align="center" width="100">
       <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" target="_blank">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="48" height="48" alt="Visual Studio Code"/>
