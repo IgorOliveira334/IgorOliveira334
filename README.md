@@ -1,80 +1,122 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:360033,100:0b8793&height=240&section=header&text=Igor%20Oliveira&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Desenvolvimento%20de%20Software&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Banner de Igor Oliveira"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:360033,100:0b8793&height=240&section=header&text=Igor%20Oliveira&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Frontend%20Developer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Igor Oliveira banner"/>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-oliveira-15b949320/) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:igor.oliveira7780@gmail.com) [![Portfólio](https://img.shields.io/badge/Portfólio-FF5722?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/IgorOliveira334/Portfolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-oliveira-dev01) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=igor.oliveira7780@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/IgorOliveira334/Portfolio)
 
 ![Open to work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20work-a855f7?style=flat-square) [![GitHub](https://img.shields.io/badge/GitHub-Igor%20Oliveira-6366f1?style=flat-square&logo=github&logoColor=white)](https://github.com/IgorOliveira334) ![Rio de Janeiro](https://img.shields.io/badge/Rio%20de%20Janeiro-333?style=flat-square)
 
 </div>
 
-## Sobre
+## About
 
-Sou formado em **Análise e Desenvolvimento de Sistemas** e direciono minha trajetória para o desenvolvimento de software, com interesse especial em desenvolvimento Front-End. Gosto de transformar ideias em aplicações práticas, trabalhando na construção de interfaces, lógica de programação, integração com APIs e persistência de dados.
+Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos em HTML, CSS e JavaScript e busco aprimorar minhas habilidades por meio de projetos práticos, criando interfaces responsivas, acessíveis e funcionais.
 
-Meus projetos reúnem experiências com **HTML, CSS, JavaScript, TypeScript, Angular, Ionic, PHP, MySQL e Python**. Também desenvolvi aplicações que utilizam conceitos de organização MVC, armazenamento no navegador, manipulação de dados e dashboards interativos.
+- ⌖ **Location** · Rio de Janeiro
+- ◎ **Education** · Ensino Superior Completo
+- ⟳ **Learning** · JavaScript, Desenvolvimento Front-End, Design Responsivo, Acessibilidade Digital e Git/GitHub
+- ✦ **Fun fact** · Gosto de transformar ideias em projetos reais por meio da programação e estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades em desenvolvimento web.
 
-Atualmente, sigo aprimorando minhas habilidades em desenvolvimento web, qualidade de código, responsividade e experiência do usuário.
+## Featured Projects
 
-- **Formação:** Análise e Desenvolvimento de Sistemas
-- **Foco:** Desenvolvimento Front-End e aplicações web
-- **Prática:** projetos pessoais e acadêmicos publicados no GitHub
-- **Localização:** Rio de Janeiro, Brasil
+- [Dust in the Wind](https://github.com/IgorOliveira334/Dust-in-the-Wind) — Aplicação híbrida de futebol desenvolvida com Ionic, Angular e TypeScript. O projeto reúne notícias, consulta de placares, área de usuário e uma interface de chatbot voltada a assuntos relacionados ao futebol.
 
-## Projetos em destaque
+## Stack
 
-### [Dust in the Wind](https://github.com/IgorOliveira334/Dust-in-the-Wind)
-Aplicação híbrida sobre futebol, construída com Ionic, Angular e TypeScript. Possui módulos de notícias, consulta de placares, telas de conta e chatbot. O projeto também conta com backend próprio para intermediar integrações externas.
+### Languages
 
-**Tecnologias:** Ionic, Angular, TypeScript, SCSS, Capacitor e Node.js no backend.
+<table>
+  <tr>
+    <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="48" height="48" alt="CSS"/>
+      </a>
+      <br/>CSS
+    </td>
+    <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="48" height="48" alt="HTML"/>
+      </a>
+      <br/>HTML
+    </td>
+    <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript"/>
+      </a>
+      <br/>JavaScript
+    </td>
+    <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="48" height="48" alt="PHP"/>
+      </a>
+      <br/>PHP
+    </td>
+    <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python"/>
+      </a>
+      <br/>Python
+    </td>
+  </tr>
+</table>
 
-### [Livraria Universal](https://github.com/IgorOliveira334/Livraria-Universal)
-Sistema web de livraria com catálogo de livros, usuários, autores e registros de compras, utilizando PHP e MySQL. A estrutura do código separa responsabilidades em diretórios de Controller, DAO e Model.
+### Framework
 
-**Tecnologias:** PHP, MySQL, PDO, HTML, JavaScript e Tailwind CSS.
+<table>
+  <tr>
+    <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="48" height="48" alt="Bootstrap"/>
+      </a>
+      <br/>Bootstrap
+    </td>
+  </tr>
+</table>
 
-### [EstágioDev — Portal de Vagas](https://github.com/IgorOliveira334/site-estagio-LocalStorage)
-Projeto Front-End que simula um portal de oportunidades de estágio, com páginas de cadastro e login, validação de formulários, consulta de CEP via ViaCEP e armazenamento demonstrativo no navegador.
+### Backend & Databases
 
-**Tecnologias:** HTML, CSS, JavaScript, Bootstrap e LocalStorage.
+<table>
+  <tr>
+    <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL"/>
+      </a>
+      <br/>MySQL
+    </td>
+    <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" width="48" height="48" alt="Firebase"/>
+      </a>
+      <br/>Firebase
+    </td>
+  </tr>
+</table>
 
-### [Smart Office](https://github.com/IgorOliveira334/smart-office)
-Projeto em Python para simular medições de temperatura, luminosidade e ocupação de um escritório. Os dados são organizados em CSV e apresentados em um dashboard com filtros, indicadores e gráficos.
+### DevOps & Cloud
 
-**Tecnologias:** Python, Pandas, NumPy, Matplotlib e Streamlit.
+<table>
+  <tr>
+    <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" target="_blank" rel="noopener noreferrer">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="48" height="48" alt="AWS"/>
+      </a>
+      <br/>AWS
+    </td>
+    <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="48" height="48" alt="Visual Studio Code"/>
+      </a>
+      <br/>Visual Studio Code
+    </td>
+  </tr>
+</table>
 
-### [Portfólio](https://github.com/IgorOliveira334/Portfolio)
-Site pessoal desenvolvido para apresentar minha formação, habilidades, projetos e formas de contato, com layout responsivo, alternância de tema e recursos de navegação.
+## Languages
 
-**Tecnologias:** HTML, CSS e JavaScript.
-
-## Tecnologias e ferramentas
-
-**Front-End**
-- HTML5 e CSS3
-- JavaScript e TypeScript
-- Angular e Ionic
-- Bootstrap e Tailwind CSS
-
-**Back-End e dados**
-- PHP e Node.js
-- Python
-- MySQL e PDO
-- Pandas e NumPy
-
-**Desenvolvimento e visualização**
-- Git e GitHub
-- Capacitor
-- Streamlit e Matplotlib
-
-## Idiomas
-
-- **Inglês:** básico
+- 🌐 **Inglês** ![Basic](https://img.shields.io/badge/-Basic-ff4444?style=flat-square)
 
 ---
 
-<div align="center">
-  <sub>Obrigado por visitar meu perfil. Fique à vontade para explorar os repositórios e acompanhar minha evolução.</sub>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:360033,100:0b8793&height=240&section=footer&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Rodapé com degradê roxo e verde-azulado"/>
