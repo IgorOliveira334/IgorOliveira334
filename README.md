@@ -12,16 +12,18 @@
 
 ## About
 
-Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos em HTML, CSS e JavaScript e busco aprimorar minhas habilidades por meio de projetos práticos, criando interfaces responsivas, acessíveis e funcionais.
+Desenvolvedor com formação em Análise e Desenvolvimento de Sistemas e foco em Front-End. Desenvolvo projetos web e aplicações híbridas, buscando criar interfaces responsivas, acessíveis e funcionais. Tenho interesse em aprimorar continuamente minhas práticas de desenvolvimento e transformar ideias em soluções práticas.
 
 - ⌖ **Location** · Rio de Janeiro
-- ◎ **Education** · Ensino Superior Completo
-- ⟳ **Learning** · JavaScript, Desenvolvimento Front-End, Design Responsivo, Acessibilidade Digital e Git/GitHub
+- ◎ **Education** · Análise e Desenvolvimento de Sistemas — Ensino Superior Completo
+- ⟳ **Learning** · JavaScript, TypeScript, Desenvolvimento Front-End, Design Responsivo, Acessibilidade Digital e Git/GitHub
 - ✦ **Fun fact** · Gosto de transformar ideias em projetos reais por meio da programação e estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades em desenvolvimento web.
 
 ## Featured Projects
 
-- [Dust in the Wind](https://github.com/IgorOliveira334/Dust-in-the-Wind) — Aplicação híbrida de futebol desenvolvida com Ionic, Angular e TypeScript. O projeto reúne notícias, consulta de placares, área de usuário e uma interface de chatbot voltada a assuntos relacionados ao futebol.
+- [Dust in the Wind](https://github.com/IgorOliveira334/Dust-in-the-Wind) — Aplicação híbrida sobre futebol, desenvolvida com Ionic, Angular e TypeScript. Reúne notícias, consulta de placares, área de usuário e uma interface de chatbot.
+- [Portfolio](https://github.com/IgorOliveira334/Portfolio) — Portfólio pessoal desenvolvido com HTML, CSS e JavaScript, com layout responsivo, tema claro/escuro e recursos de acessibilidade.
+- [Smart Office](https://github.com/IgorOliveira334/smart-office) — Projeto em Python voltado à simulação de dados de um ambiente inteligente e à visualização de informações em dashboard.
 
 ## Stack
 
@@ -48,6 +50,12 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
       <br/>JavaScript
     </td>
     <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript"/>
+      </a>
+      <br/>TypeScript
+    </td>
+    <td align="center" width="100">
       <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" target="_blank">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="48" height="48" alt="PHP"/>
       </a>
@@ -67,6 +75,18 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 <table>
   <tr>
     <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" width="48" height="48" alt="Angular"/>
+      </a>
+      <br/>Angular
+    </td>
+    <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ionic/ionic-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ionic/ionic-original.svg" width="48" height="48" alt="Ionic"/>
+      </a>
+      <br/>Ionic
+    </td>
+    <td align="center" width="100">
       <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" target="_blank">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="48" height="48" alt="Bootstrap"/>
       </a>
@@ -79,6 +99,12 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
 
 <table>
   <tr>
+    <td align="center" width="100">
+      <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js"/>
+      </a>
+      <br/>Node.js
+    </td>
     <td align="center" width="100">
       <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" target="_blank">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL"/>
@@ -104,6 +130,13 @@ Profissional formado, com foco no desenvolvimento Front-End. Tenho conhecimentos
       </a>
       <br/>AWS
     </td>
+  </tr>
+</table>
+
+### Tools
+
+<table>
+  <tr>
     <td align="center" width="100">
       <a href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" target="_blank">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="48" height="48" alt="Visual Studio Code"/>
